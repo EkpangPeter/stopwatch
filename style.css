@@ -1,0 +1,120 @@
+/* --- Basic Page Layout --- */
+body {
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    transition: background 0.5s, color 0.5s;
+  }
+  
+  /* --- Theme Colors --- */
+  body.dark {
+    background-color: black;
+    color: white;
+  }
+  
+  body.light {
+    background-color: white;
+    color: black;
+  }
+  
+  /* --- Container --- */
+  .container {
+    text-align: center;
+    background-color: #0d343a; /* teal base */
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(0, 255, 255, 0.3);
+    width: 320px;
+    transition: background 0.5s;
+  }
+  
+  body.light .container {
+    background-color: #e6f9f9;
+    box-shadow: 0 0 15px rgba(0, 128, 128, 0.4);
+  }
+  
+  /* --- Display --- */
+  .display {
+    font-size: 2.5rem;
+    margin: 20px 0;
+    background-color: black;
+    color: teal;
+    padding: 15px;
+    border-radius: 10px;
+    border: 2px solid teal;
+    letter-spacing: 2px;
+  }
+  
+  body.light .display {
+    background-color: white;
+    color: black;
+    border-color: teal;
+  }
+  
+  /* --- Buttons --- */
+  .buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  
+  button {
+    background-color: teal;
+    border: none;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+  
+  button:hover {
+    background-color: #00a6a6;
+    transform: scale(1.05);
+  }
+  
+  .theme-btn {
+    margin-top: 20px;
+    background-color: transparent;
+    color: teal;
+    border: 2px solid teal;
+  }
+  
+  .theme-btn:hover {
+    background-color: teal;
+    color: white;
+  }
+  
+  /* --- Laps --- */
+  #laps {
+    margin-top: 20px;
+    list-style: none;
+    padding: 0;
+    max-height: 150px;
+    overflow-y: auto;
+    font-size: 0.9rem;
+  }
+  
+  #laps li {
+    background: rgba(0, 128, 128, 0.2);
+    margin: 4px 0;
+    padding: 6px;
+    border-radius: 5px;
+  }
+  
+  /* --- Responsive Design --- */
+  @media (max-width: 480px) {
+    .container {
+      width: 90%;
+      padding: 30px;
+    }
+    .display {
+      font-size: 2rem;
+    }
+  }
+  
